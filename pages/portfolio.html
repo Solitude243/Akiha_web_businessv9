@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Akiha concept Web & app</title>
+    <meta name="description" content="Découvrez nos réalisations : sites web, applications mobiles et projets digitaux. Portfolio complet de nos créations pour nos clients.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <img src="../assets/logo-main.png" alt="Akiha concept Web & app" class="logo">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À propos</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="../images/gallery/bo2CGi6mCRnv.png" alt="Nos réalisations" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">Notre Portfolio</h1>
+            <p class="hero-subtitle">Découvrez nos créations et réalisations</p>
+        </div>
+    </section>
+
+    <!-- Filtres Portfolio -->
+    <section class="section">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <div style="display: inline-flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+                <button class="btn filter-btn active" data-filter="all">Tous</button>
+                <button class="btn-outline btn filter-btn" data-filter="web">Sites Web</button>
+                <button class="btn-outline btn filter-btn" data-filter="mobile">Applications</button>
+                <button class="btn-outline btn filter-btn" data-filter="ecommerce">E-commerce</button>
+                <button class="btn-outline btn filter-btn" data-filter="design">Design</button>
+            </div>
+        </div>
+
+        <!-- Projets Portfolio -->
+        <div class="grid grid-3" id="portfolio-grid">
+            <!-- Projet 1 -->
+            <div class="card portfolio-item" data-category="web ecommerce">
+                <img src="../images/gallery/wS8MS78huYiO.png" alt="Boutique Mode Online" class="card-image gallery-image">
+                <h3 class="card-title">Boutique Mode Online</h3>
+                <p class="card-text">Plateforme e-commerce complète avec système de paiement, gestion des stocks et interface d'administration.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">React</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Node.js</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Stripe</span>
+                </div>
+                <a href="project-ecommerce-1.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 2 -->
+            <div class="card portfolio-item" data-category="mobile">
+                <img src="../images/gallery/Q9K62PyQq7VG.webp" alt="App Fitness Tracker" class="card-image gallery-image">
+                <h3 class="card-title">App Fitness Tracker</h3>
+                <p class="card-text">Application mobile de suivi fitness avec géolocalisation, statistiques et défis communautaires.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">React Native</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Firebase</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Maps API</span>
+                </div>
+                <a href="project-mobile-1.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 3 -->
+            <div class="card portfolio-item" data-category="web design">
+                <img src="../images/gallery/J1msOITIfhYS.png" alt="Site Corporate TechCorp" class="card-image gallery-image">
+                <h3 class="card-title">Site Corporate TechCorp</h3>
+                <p class="card-text">Site vitrine moderne pour une entreprise technologique avec animations CSS avancées et optimisation SEO.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Vue.js</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">GSAP</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Nuxt.js</span>
+                </div>
+                <a href="project-web-1.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 4 -->
+            <div class="card portfolio-item" data-category="mobile">
+                <img src="../images/gallery/ODvuWd7wl7Vo.png" alt="App de Livraison" class="card-image gallery-image">
+                <h3 class="card-title">App de Livraison</h3>
+                <p class="card-text">Application de livraison avec suivi en temps réel, système de notation et paiement intégré.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Flutter</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Google Maps</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">PayPal</span>
+                </div>
+                <a href="project-mobile-2.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 5 -->
+            <div class="card portfolio-item" data-category="web ecommerce">
+                <img src="../images/gallery/mknfoKEpQTaw.jpg" alt="Marketplace Artisans" class="card-image gallery-image">
+                <h3 class="card-title">Marketplace Artisans</h3>
+                <p class="card-text">Plateforme marketplace connectant artisans et clients avec système de commissions et messagerie intégrée.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Laravel</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">MySQL</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">AWS</span>
+                </div>
+                <a href="project-ecommerce-2.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 6 -->
+            <div class="card portfolio-item" data-category="design">
+                <img src="../images/gallery/CFTkaVvOcSeG.png" alt="Refonte UX Banking App" class="card-image gallery-image">
+                <h3 class="card-title">Refonte UX Banking App</h3>
+                <p class="card-text">Refonte complète de l'expérience utilisateur d'une application bancaire mobile avec focus sur l'accessibilité.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Figma</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Prototyping</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">User Testing</span>
+                </div>
+                <a href="project-design-1.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 7 -->
+            <div class="card portfolio-item" data-category="web">
+                <img src="../images/gallery/zQdxpH7YBmUn.png" alt="Plateforme SaaS" class="card-image gallery-image">
+                <h3 class="card-title">Plateforme SaaS</h3>
+                <p class="card-text">Application SaaS de gestion de projets avec tableau de bord analytique et collaboration en temps réel.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Angular</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Python</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">PostgreSQL</span>
+                </div>
+                <a href="project-web-2.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 8 -->
+            <div class="card portfolio-item" data-category="mobile">
+                <img src="../images/gallery/SwNrYK4tgQx1.jpeg" alt="App Éducative" class="card-image gallery-image">
+                <h3 class="card-title">App Éducative</h3>
+                <p class="card-text">Application éducative gamifiée pour l'apprentissage des langues avec système de progression et récompenses.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Swift</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Core Data</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">GameKit</span>
+                </div>
+                <a href="project-mobile-3.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 9 -->
+            <div class="card portfolio-item" data-category="web design">
+                <img src="../images/gallery/FxxsuJ99eO1m.jpg" alt="Portfolio Photographe" class="card-image gallery-image">
+                <h3 class="card-title">Portfolio Photographe</h3>
+                <p class="card-text">Site portfolio artistique avec galerie interactive, système de réservation et blog intégré.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">WordPress</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Custom Theme</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Lightbox</span>
+                </div>
+                <a href="project-web-3.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 10 -->
+            <div class="card portfolio-item" data-category="ecommerce">
+                <img src="../images/gallery/UvnHlJNJzO9v.jpg" alt="Boutique Bio" class="card-image gallery-image">
+                <h3 class="card-title">Boutique Bio</h3>
+                <p class="card-text">E-commerce spécialisé dans les produits biologiques avec système d'abonnement et livraison programmée.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Shopify</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Liquid</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Subscription</span>
+                </div>
+                <a href="project-ecommerce-3.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 11 -->
+            <div class="card portfolio-item" data-category="web">
+                <img src="../images/gallery/1UsvTOwTjntu.jpeg" alt="Plateforme Événementielle" class="card-image gallery-image">
+                <h3 class="card-title">Plateforme Événementielle</h3>
+                <p class="card-text">Site de gestion d'événements avec billetterie en ligne, check-in mobile et analytics en temps réel.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Django</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Redis</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">QR Codes</span>
+                </div>
+                <a href="project-web-4.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+
+            <!-- Projet 12 -->
+            <div class="card portfolio-item" data-category="design">
+                <img src="../images/gallery/jQ7zlMsVt3DI.webp" alt="Design System" class="card-image gallery-image">
+                <h3 class="card-title">Design System Enterprise</h3>
+                <p class="card-text">Création d'un design system complet pour une grande entreprise avec composants réutilisables et guidelines.</p>
+                <div style="margin: 1rem 0;">
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Figma</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem; margin-right: 0.5rem;">Storybook</span>
+                    <span style="background: #333; padding: 0.2rem 0.6rem; border-radius: 10px; font-size: 0.8rem;">Documentation</span>
+                </div>
+                <a href="project-design-2.html" class="btn" style="font-size: 0.9rem;">Voir le projet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistiques -->
+    <section class="section">
+        <h2 class="section-title">Nos Réalisations en Chiffres</h2>
+        <div class="grid grid-4">
+            <div class="card" style="text-align: center;">
+                <h3 style="font-size: 3rem; margin-bottom: 0.5rem;"><span class="counter" data-target="150">0</span>+</h3>
+                <p>Projets réalisés</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="font-size: 3rem; margin-bottom: 0.5rem;"><span class="counter" data-target="98">0</span>%</h3>
+                <p>Clients satisfaits</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="font-size: 3rem; margin-bottom: 0.5rem;"><span class="counter" data-target="45">0</span></h3>
+                <p>Applications mobiles</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h3 style="font-size: 3rem; margin-bottom: 0.5rem;"><span class="counter" data-target="85">0</span></h3>
+                <p>Sites web créés</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Utilisées -->
+    <section class="section">
+        <h2 class="section-title">Technologies Maîtrisées</h2>
+        <div class="grid grid-2">
+            <div>
+                <h3 style="margin-bottom: 1rem;">Frontend</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem;">
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/sfrhIUf4YkYG.png" alt="React" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>React</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/oJahDPDBpbxC.png" alt="Vue.js" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>Vue.js</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/oJahDPDBpbxC.png" alt="Angular" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>Angular</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/oJahDPDBpbxC.png" alt="TypeScript" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>TypeScript</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 1rem;">Backend & Mobile</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem;">
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/oJahDPDBpbxC.png" alt="Node.js" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>Node.js</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/oJahDPDBpbxC.png" alt="Python" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>Python</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/3ofCqHTACYql.png" alt="Flutter" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>Flutter</p>
+                    </div>
+                    <div class="card" style="text-align: center; padding: 1rem;">
+                        <img src="../images/tech/3ofCqHTACYql.png" alt="React Native" style="width: 50px; height: 50px; object-fit: contain; margin-bottom: 0.5rem;">
+                        <p>React Native</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div style="text-align: center; background: #1a1a1a; padding: 3rem; border-radius: 10px;">
+            <h2 style="margin-bottom: 1rem;">Votre projet sera le prochain ?</h2>
+            <p style="margin-bottom: 2rem; color: #cccccc;">
+                Contactez-nous pour discuter de votre projet et rejoindre notre portfolio de réussites.
+            </p>
+            <a href="contact.html" class="btn" style="margin-right: 1rem;">Démarrer un projet</a>
+            <a href="services.html" class="btn-outline btn">Découvrir nos services</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Akiha concept Web & app</h3>
+                <p>Votre partenaire pour des solutions web et mobiles innovantes. Nous transformons vos idées en réalité digitale.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul style="list-style: none;">
+                    <li><a href="services.html">Développement Web</a></li>
+                    <li><a href="services.html">Applications Mobiles</a></li>
+                    <li><a href="services.html">Design UX/UI</a></li>
+                    <li><a href="services.html">Consulting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liens rapides</h3>
+                <ul style="list-style: none;">
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: chadrackepenge@gmail.com</p>
+                <p>Téléphone: +33 1 23 45 67 89</p>
+                <p>Adresse: Kinshasa, Tshangu</p><div style="margin-top: 1rem; display: flex; gap: 0.8rem;"><a href="https://www.facebook.com/profile.php?id=61583498385003" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a><a href="https://x.com/Solitude2433361" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-x-twitter"></i></a><a href="https://wa.me/243972247776" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-whatsapp"></i></a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Akiha concept Web & app. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Filtrage du portfolio
+        document.addEventListener("DOMContentLoaded", function() {
+            const filterBtns = document.querySelectorAll(".filter-btn");
+            const portfolioItems = document.querySelectorAll(".portfolio-item");
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener("click", function() {
+                    const filter = this.getAttribute("data-filter");
+                    
+                    // Mise à jour des boutons actifs
+                    filterBtns.forEach(b => {
+                        b.classList.remove("active");
+                        b.classList.add("btn-outline");
+                        b.classList.remove("btn");
+                    });
+                    this.classList.add("active");
+                    this.classList.remove("btn-outline");
+                    this.classList.add("btn");
+                    
+                    // Filtrage des éléments
+                    portfolioItems.forEach(item => {
+                        if (filter === "all" || item.getAttribute("data-category").includes(filter)) {
+                            item.style.display = "block";
+                            item.style.opacity = "0";
+                            setTimeout(() => {
+                                item.style.opacity = "1";
+                            }, 100);
+                        } else {
+                            item.style.opacity = "0";
+                            setTimeout(() => {
+                                item.style.display = "none";
+                            }, 300);
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+

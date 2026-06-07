@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Akiha Concept | Portfolio Visuel Professionnel</title>
+    <meta name="description" content="Découvrez notre galerie complète : interfaces e-commerce, dashboards, applications mobiles, designs web et projets digitaux innovants.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            cursor: pointer;
+            height: 300px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay-icon {
+            font-size: 3rem;
+            color: #fff;
+        }
+
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            padding: 2rem;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .lightbox-content img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            font-size: 2rem;
+            color: #fff;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0;
+            transition: var(--transition);
+        }
+
+        .lightbox-close:hover {
+            color: var(--accent-primary);
+        }
+
+        .gallery-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .category-btn {
+            padding: 0.8rem 1.5rem;
+            border: 2px solid var(--accent-primary);
+            background: transparent;
+            color: var(--accent-primary);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .category-btn.active {
+            background: var(--accent-primary);
+            color: #fff;
+        }
+
+        .category-btn:hover {
+            background: var(--accent-primary);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="../assets/logo-main.png" alt="Akiha Concept" style="height: 45px; width: auto;">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À Propos</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="theme-toggle" title="Changer de thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="../images/gallery/UuVFle31UvLn.jpg" alt="Galerie Professionnelle" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">Galerie Visuelle</h1>
+            <p class="hero-subtitle">Découvrez nos réalisations : interfaces, dashboards, applications et designs innovants</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <h2 class="section-title">Nos Réalisations Visuelles</h2>
+        <p class="section-subtitle">Une collection complète de nos projets et créations digitales</p>
+
+        <div class="gallery-categories">
+            <button class="category-btn active" onclick="filterGallery('all')">Tous</button>
+            <button class="category-btn" onclick="filterGallery('ecommerce')">E-commerce</button>
+            <button class="category-btn" onclick="filterGallery('dashboard')">Dashboards</button>
+            <button class="category-btn" onclick="filterGallery('mobile')">Mobile</button>
+            <button class="category-btn" onclick="filterGallery('web')">Web Design</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Les images seront chargées dynamiquement -->
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div style="text-align: center; background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary)); padding: 4rem; border-radius: 15px; border: 1px solid var(--border-color);">
+            <h2 style="margin-bottom: 1rem; font-size: 2.5rem;">Inspiré par nos créations ?</h2>
+            <p style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 1.1rem;">Contactez-nous pour discuter de votre prochain projet digital.</p>
+            <a href="contact.html" class="btn">Démarrer votre projet</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Akiha Concept</h3>
+                <p>Votre partenaire pour des solutions web et mobiles innovantes. Nous transformons vos idées en réalité digitale avec excellence et créativité.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html">Développement Web</a></li>
+                    <li><a href="services.html">Applications Mobiles</a></li>
+                    <li><a href="services.html">Design UX/UI</a></li>
+                    <li><a href="services.html">Consulting Digitale</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="gallery.html">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: <a href="mailto:chadrackepenge@gmail.com">chadrackepenge@gmail.com</a></p>
+                <p>Téléphone: <a href="tel:+243972247776">+243 972 247 776</a></p>
+                <p>Localisation: Kinshasa, Tshangu, RDC</p>
+                <div style="margin-top: 1rem; display: flex; gap: 0.8rem;">
+                    <a href="https://www.facebook.com/profile.php?id=61583498385003" target="_blank" style="color: var(--text-secondary); text-decoration: none;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Solitude2433361" target="_blank" style="color: var(--text-secondary); text-decoration: none;"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://wa.me/243972247776" target="_blank" style="color: var(--text-secondary); text-decoration: none;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Akiha Concept. Tous droits réservés. | Développé avec passion pour votre succès digital.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Galerie d'images avec catégories - Images originales + 25 nouvelles images de sites web
+        const galleryImages = [
+            // Images originales
+            { src: '../images/gallery/l0jkdWg8ejNZ.jpeg', category: 'web', title: 'Wireframing & Prototypage' },
+            { src: '../images/gallery/mknfoKEpQTaw.jpg', category: 'dashboard', title: 'Dashboard E-commerce' },
+            { src: '../images/gallery/Q9K62PyQq7VG.webp', category: 'mobile', title: 'Design Mobile Moderne' },
+            { src: '../images/gallery/wS8MS78huYiO.png', category: 'ecommerce', title: 'Template E-commerce' },
+            { src: '../images/gallery/J1msOITIfhYS.png', category: 'web', title: 'Portfolio Showcase' },
+            { src: '../images/gallery/YtJc8ImS4e6y.png', category: 'mobile', title: 'Tendances UX/UI 2025' },
+            { src: '../images/gallery/zQdxpH7YBmUn.png', category: 'dashboard', title: 'Dashboard Analytique' },
+            { src: '../images/gallery/bo2CGi6mCRnv.png', category: 'web', title: 'Interface Prototypage' },
+            { src: '../images/gallery/UuVFle31UvLn.jpg', category: 'web', title: 'Blog Digital Marketing' },
+            { src: '../images/gallery/NOAq3h43ToYx.jpg', category: 'web', title: 'Services Professionnels' },
+            { src: '../images/gallery/UvnHlJNJzO9v.jpg', category: 'web', title: 'Marketing Digital' },
+            { src: '../images/gallery/1UsvTOwTjntu.jpeg', category: 'web', title: 'Portfolio Design' },
+            { src: '../images/gallery/jQ7zlMsVt3DI.webp', category: 'web', title: 'Inspiration Portfolio' },
+            { src: '../images/gallery/KxfawuP8A7OZ.webp', category: 'web', title: 'Showcase Design' },
+            { src: '../images/gallery/dCUgRz9rekbv.jpg', category: 'web', title: 'Services Digitaux' },
+            { src: '../images/gallery/CtvgPUoPOqiU.png', category: 'web', title: 'Tech Blogs' },
+            { src: '../images/gallery/BuGjUyAchxLu.jpeg', category: 'web', title: 'Transformation Digitale' },
+            { src: '../images/gallery/ODvuWd7wl7Vo.png', category: 'web', title: 'Collaboration Dev' },
+            { src: '../images/gallery/xpv9eCRGP66A.jpeg', category: 'web', title: 'Culture Digitale' },
+            { src: '../images/gallery/CFTkaVvOcSeG.png', category: 'web', title: 'Teamwork Software' },
+            { src: '../images/gallery/grHcIa9nW0Gh.jpg', category: 'web', title: 'Collaboration Dev' },
+            { src: '../images/gallery/SwNrYK4tgQx1.jpeg', category: 'web', title: 'Web Development' },
+            { src: '../images/gallery/FxxsuJ99eO1m.jpg', category: 'web', title: 'Workspace Programmer' },
+            { src: '../images/gallery/y5X0gANHpavV.jpg', category: 'mobile', title: 'App Showcase 3D' },
+            { src: '../images/gallery/XVG4cXjYQx7n.jpg', category: 'web', title: 'Web Design Portfolio' },
+            { src: '../images/gallery/km3m2JQlGQZn.jpg', category: 'web', title: 'UI Screenshots' },
+            { src: '../images/gallery/xKJyQ1mn9Yeb.jpg', category: 'web', title: 'Personal Website' },
+            { src: '../images/gallery/0wsnUNqhFuSX.jpg', category: 'web', title: 'Login UI Design' },
+            { src: '../images/gallery/4jAkWBrwatSJ.jpg', category: 'web', title: 'Login Page Examples' },
+            // 25 nouvelles images de sites web professionnels
+            { src: '../images/gallery/new_web_designs/gallery-1780828861091836541.jpeg', category: 'web', title: 'Web Design Moderne' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861107092381.jpg', category: 'dashboard', title: 'Dashboard Analytics' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861121923923.jpg', category: 'mobile', title: 'Mobile App UI' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861137000138.png', category: 'ecommerce', title: 'E-commerce Showcase' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861151989959.webp', category: 'web', title: 'Portfolio Design' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861167009326.png', category: 'dashboard', title: 'Dashboard Professionnel' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861181823324.jpg', category: 'web', title: 'Landing Page' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861196735761.png', category: 'web', title: 'Corporate Website' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861211463870.jpg', category: 'web', title: 'Blog Platform' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861226132394.webp', category: 'web', title: 'Service Page' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861241050641.png', category: 'web', title: 'Marketing Site' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861256014664.png', category: 'web', title: 'Portfolio Showcase' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861270616212.png', category: 'web', title: 'Creative Design' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861285320614.png', category: 'web', title: 'Modern Interface' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861299965712.png', category: 'web', title: 'Digital Services' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861314567247.jpg', category: 'web', title: 'Tech Blog' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861329314438.png', category: 'dashboard', title: 'Analytics Dashboard' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861344152808.png', category: 'mobile', title: 'Mobile Design' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861359053591.png', category: 'web', title: 'Web Application' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861373798417.png', category: 'web', title: 'Agency Portfolio' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861388644051.jpg', category: 'web', title: 'Design Studio' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861403552670.webp', category: 'web', title: 'Development Hub' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861418346561.png', category: 'web', title: 'Creative Platform' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861433515624.jpg', category: 'web', title: 'Business Website' },
+            { src: '../images/gallery/new_web_designs/gallery-1780828861448672835.jpg', category: 'web', title: 'Showcase Gallery' }
+        ];
+
+        function loadGallery(category = 'all') {
+            const gallery = document.getElementById('gallery-grid');
+            gallery.innerHTML = '';
+
+            const filtered = category === 'all' ? galleryImages : galleryImages.filter(img => img.category === category);
+
+            filtered.forEach(image => {
+                const item = document.createElement('div');
+                item.className = 'gallery-item';
+                item.innerHTML = `
+                    <img src="${image.src}" alt="${image.title}" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search gallery-overlay-icon"></i>
+                    </div>
+                `;
+                item.addEventListener('click', () => openLightbox(image.src, image.title));
+                gallery.appendChild(item);
+            });
+        }
+
+        function filterGallery(category) {
+            // Mettre à jour les boutons actifs
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Charger la galerie filtrée
+            loadGallery(category);
+        }
+
+        function openLightbox(src, title) {
+            const lightbox = document.createElement('div');
+            lightbox.className = 'lightbox';
+            lightbox.innerHTML = `
+                <div class="lightbox-content">
+                    <button class="lightbox-close" onclick="this.closest('.lightbox').remove()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <img src="${src}" alt="${title}">
+                    <p style="text-align: center; color: #fff; margin-top: 1rem;">${title}</p>
+                </div>
+            `;
+            document.body.appendChild(lightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) lightbox.remove();
+            });
+        }
+
+        // Charger la galerie au chargement de la page
+        document.addEventListener('DOMContentLoaded', () => {
+            loadGallery('all');
+        });
+    </script>
+</body>
+</html>

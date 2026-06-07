@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'importance du SEO pour votre visibilité en ligne - Akiha Concept</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <img src="../assets/logo-main.png" alt="Akiha Concept" class="logo">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À propos</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="../images/gallery/YtJc8ImS4e6y.png" alt="L'importance du SEO pour votre visibilité en ligne" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">L'importance du SEO pour votre visibilité en ligne</h1>
+            <p class="hero-subtitle">Comprenez pourquoi le référencement naturel est crucial.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div style="max-width: 800px; margin: 0 auto; line-height: 1.8; color: #cccccc;">
+            
+            <p>En 2026, le SEO ne se limite plus aux mots-clés. C'est une question d'autorité et d'expérience utilisateur.</p>
+            <h3>L'Expérience Utilisateur (Core Web Vitals)</h3>
+            <p>Google privilégie les sites rapides, stables et faciles à naviguer sur mobile.</p>
+            <h3>Le Contenu de Haute Qualité (E-E-A-T)</h3>
+            <p>L'expertise, l'expérience, l'autorité et la fiabilité sont les piliers de votre classement.</p>
+            <h3>SEO Local</h3>
+            <p>Pour les entreprises physiques, être présent dans les résultats locaux est vital pour attirer des clients de proximité.</p>
+        
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #333;">
+                <a href="blog.html" class="btn">Retour au blog</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Akiha Concept</h3>
+                <p>Votre partenaire pour des solutions web et mobiles innovantes.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Akiha Concept. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>

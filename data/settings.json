@@ -1,0 +1,16 @@
+{
+  "site_name": "Akiha Concept",
+  "site_email": "contact@akihaconcept.com",
+  "admin_email": "chadrackepenge@gmail.com",
+  "phone": "+243 972 247 776",
+  "address": "Kinshasa, Tshangu, RDC",
+  "founded_year": 2024,
+  "theme": "dark",
+  "founder": {
+    "name": "Epenge Chadrack",
+    "email": "chadrackepenge@gmail.com",
+    "phone": "+243 972 247 776",
+    "title": "Fondateur & Directeur Général",
+    "education": "Polytechnique, Université de Kinshasa"
+  }
+}

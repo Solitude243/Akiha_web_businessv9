@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Akiha concept Web & app</title>
+    <meta name="description" content="Contactez Akiha concept Web & app pour discuter de votre projet de développement web ou d'application mobile. Demandez un devis gratuit.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <img src="../assets/logo-main.png" alt="Akiha concept Web & app" class="logo">
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À propos</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Témoignages</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="../images/gallery/BuGjUyAchxLu.jpeg" alt="Contactez-nous" class="hero-image">
+        <div class="hero-content">
+            <h1 class="hero-title">Contactez-nous</h1>
+            <p class="hero-subtitle">Discutons de votre prochain projet digital</p>
+        </div>
+    </section>
+
+    <!-- Formulaire de Contact -->
+    <section class="section">
+        <h2 class="section-title">Envoyez-nous un message</h2>
+        <div class="grid grid-2" style="align-items: flex-start;">
+            <div>
+                <form id="contact-form" style="background: #1a1a1a; padding: 2rem; border-radius: 10px;">
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="name" style="display: block; margin-bottom: 0.5rem; color: #fff;">Nom Complet</label>
+                        <input type="text" id="name" name="name" required style="width: 100%; padding: 0.8rem; border-radius: 5px; border: 1px solid #333; background: #000; color: #fff;">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="email" style="display: block; margin-bottom: 0.5rem; color: #fff;">Email</label>
+                        <input type="email" id="email" name="email" required style="width: 100%; padding: 0.8rem; border-radius: 5px; border: 1px solid #333; background: #000; color: #fff;">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="subject" style="display: block; margin-bottom: 0.5rem; color: #fff;">Sujet</label>
+                        <input type="text" id="subject" name="subject" required style="width: 100%; padding: 0.8rem; border-radius: 5px; border: 1px solid #333; background: #000; color: #fff;">
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="message" style="display: block; margin-bottom: 0.5rem; color: #fff;">Votre Message</label>
+                        <textarea id="message" name="message" rows="6" required style="width: 100%; padding: 0.8rem; border-radius: 5px; border: 1px solid #333; background: #000; color: #fff;"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+            <div>
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">Nos Coordonnées</h3>
+                <p style="color: #cccccc; margin-bottom: 1rem;">
+                    N'hésitez pas à nous contacter par téléphone ou email, ou à nous rendre visite à nos bureaux.
+                </p>
+                <ul style="list-style: none; margin-bottom: 2rem;">
+                    <li style="margin-bottom: 0.8rem;">
+                        <strong>Email:</strong> <a href="mailto:chadrackepenge@gmail.com" style="color: #fff; text-decoration: none;">chadrackepenge@gmail.com</a>
+                    </li>
+                    <li style="margin-bottom: 0.8rem;">
+                        <strong>Téléphone:</strong> <a href="tel:+33123456789" style="color: #fff; text-decoration: none;">+33 1 23 45 67 89</a>
+                    </li>
+                    <li style="margin-bottom: 0.8rem;">
+                        <strong>Adresse:</strong> 123 Rue de la Tech, 75001 Paris, France
+                    </li>
+                </ul>
+
+                <h3 style="font-size: 2rem; margin-bottom: 1rem;">Retrouvez-nous sur la carte</h3>
+                <div style="background: #1a1a1a; border-radius: 10px; overflow: hidden;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.99162577969!2d2.292292615674849!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e29648f9f63%3A0x8f1d3e1d3e1d3e1d!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1678901234567!5m2!1sfr!2sfr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <h2 class="section-title">Questions Fréquentes</h2>
+        <div class="grid grid-2">
+            <div class="card">
+                <h3 class="card-title" style="cursor: pointer;" onclick="toggleFAQ(this)">Quel est votre processus de développement ?</h3>
+                <p class="card-text" style="display: none; margin-top: 1rem; color: #cccccc;">
+                    Notre processus se déroule en plusieurs étapes : analyse des besoins, conception UX/UI, développement agile, tests rigoureux et déploiement. Nous assurons un suivi constant et une communication transparente à chaque phase.
+                </p>
+            </div>
+            <div class="card">
+                <h3 class="card-title" style="cursor: pointer;" onclick="toggleFAQ(this)">Combien de temps prend la création d'un site web ?</h3>
+                <p class="card-text" style="display: none; margin-top: 1rem; color: #cccccc;">
+                    La durée varie en fonction de la complexité du projet. Un site vitrine simple peut prendre 3-4 semaines, tandis qu'une plateforme e-commerce ou une application complexe peut nécessiter plusieurs mois. Nous vous fournirons une estimation précise après l'analyse de vos besoins.
+                </p>
+            </div>
+            <div class="card">
+                <h3 class="card-title" style="cursor: pointer;" onclick="toggleFAQ(this)">Proposez-vous la maintenance après le lancement ?</h3>
+                <p class="card-text" style="display: none; margin-top: 1rem; color: #cccccc;">
+                    Oui, nous offrons des services de maintenance et de support post-lancement pour assurer le bon fonctionnement, la sécurité et l'évolution de votre solution digitale. Des forfaits adaptés à vos besoins sont disponibles.
+                </p>
+            </div>
+            <div class="card">
+                <h3 class="card-title" style="cursor: pointer;" onclick="toggleFAQ(this)">Quel est le coût de vos services ?</h3>
+                <p class="card-text" style="display: none; margin-top: 1rem; color: #cccccc;">
+                    Nos tarifs sont personnalisés en fonction de la complexité et des fonctionnalités de votre projet. Nous vous invitons à nous contacter pour une consultation gratuite et un devis détaillé sans engagement.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div style="text-align: center; background: #1a1a1a; padding: 3rem; border-radius: 10px;">
+            <h2 style="margin-bottom: 1rem;">Prêt à démarrer votre projet ?</h2>
+            <p style="margin-bottom: 2rem; color: #cccccc;">
+                Contactez-nous dès aujourd'hui pour discuter de vos besoins et obtenir un devis personnalisé.
+            </p>
+            <a href="contact.html" class="btn" style="margin-right: 1rem;">Nous contacter</a>
+            <a href="portfolio.html" class="btn-outline btn">Voir nos réalisations</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Akiha concept Web & app</h3>
+                <p>Votre partenaire pour des solutions web et mobiles innovantes. Nous transformons vos idées en réalité digitale.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul style="list-style: none;">
+                    <li><a href="services.html">Développement Web</a></li>
+                    <li><a href="services.html">Applications Mobiles</a></li>
+                    <li><a href="services.html">Design UX/UI</a></li>
+                    <li><a href="services.html">Consulting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Liens rapides</h3>
+                <ul style="list-style: none;">
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: chadrackepenge@gmail.com</p>
+                <p>Téléphone: +33 1 23 45 67 89</p>
+                <p>Adresse: Kinshasa, Tshangu</p><div style="margin-top: 1rem; display: flex; gap: 0.8rem;"><a href="https://www.facebook.com/profile.php?id=61583498385003" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a><a href="https://x.com/Solitude2433361" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-x-twitter"></i></a><a href="https://wa.me/243972247776" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-whatsapp"></i></a></div>
+                <div style="margin-top: 1rem; display: flex; gap: 0.8rem;">
+                    <a href="https://www.facebook.com/profile.php?id=61583498385003" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Solitude2433361" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://wa.me/243972247776" target="_blank" style="color: #fff; text-decoration: none; font-size: 1.5rem;"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Akiha concept Web & app. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+            } else {
+                answer.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>
+
+
